@@ -27,6 +27,12 @@
       "version": "0.1.1"
     },
     {
+      "name": "ankka-surface",
+      "source": "./plugins/ankka-surface",
+      "description": "The ankka-surface documentation as a skill — holding what a person last asked for on the server as an ankka entity, declaring its vocabulary, writing its interpreter, serving it over HTTP, and rendering and steering it from any device.",
+      "version": "0.1.0"
+    },
+    {
       "name": "pr-review",
       "source": "./plugins/pr-review",
       "description": "Code review as skills: the general checklist every pull request is checked against, then the checklist of each language the diff touches (Scala, Java, Kotlin, Go, Python, Rust, TypeScript); findings labelled by severity with a verdict. Needs nothing from ankka.",
