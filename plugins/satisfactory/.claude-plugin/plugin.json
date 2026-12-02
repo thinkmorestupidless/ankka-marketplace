@@ -1,6 +1,6 @@
 {
   "name": "satisfactory",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "The satisfactory documentation as skills — the service and its API, the Scala client, using it from an ankka application, and writing a model.",
   "author": {
     "name": "thinkmorestupidless",
